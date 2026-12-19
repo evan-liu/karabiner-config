@@ -389,6 +389,10 @@ function layer_snippet() {
 
 function layer_system() {
   return layer('`', 'system').manipulators({
+    0: to$(
+      `osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to not dark mode'`,
+    ),
+
     1: toMouseCursorPosition({ x: '25%', y: '50%', screen: 0 }),
     2: toMouseCursorPosition({ x: '50%', y: '50%', screen: 0 }),
     3: toMouseCursorPosition({ x: '75%', y: '50%', screen: 0 }),
